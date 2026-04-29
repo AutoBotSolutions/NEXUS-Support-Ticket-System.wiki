@@ -2,7 +2,7 @@
 
 A full-featured support ticket management system with MongoDB integration and GitHub issue synchronization.
 
-## 🚀 Overview
+## Overview
 
 NEXUS Support System is an advanced ticket management platform designed for modern support operations. It provides seamless integration with GitHub, comprehensive security features, and a sci-fi themed web interface.
 
