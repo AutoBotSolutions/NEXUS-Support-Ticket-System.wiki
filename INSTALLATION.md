@@ -2,6 +2,22 @@
 
 This guide provides step-by-step instructions for installing and setting up NEXUS Support System.
 
+## 🔗 Installation Files
+
+### Installation Scripts
+- [Linux Installer](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/install.sh) - Linux/macOS installation script
+- [Windows Installer](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/install.ps1) - Windows PowerShell installer
+- [Node.js Installer](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/install.js) - Cross-platform installer
+
+### Configuration Files
+- [Environment Example](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/.env.example) - Environment variables template
+- [Package Configuration](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/package.json) - Dependencies and scripts
+- [Docker Configuration](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/docker-compose.yml) - Container setup
+
+### Database Setup
+- [Database Config](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/config/database.js) - Database configuration
+- [MongoDB Setup](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/config/database.js) - MongoDB connection
+
 ## Table of Contents
 
 - [Quick Start (Automated Installer)](#quick-start-automated-installer)

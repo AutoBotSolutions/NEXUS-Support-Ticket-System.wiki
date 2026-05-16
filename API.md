@@ -2,6 +2,26 @@
 
 Complete API reference for NEXUS Support System.
 
+## 🔗 API Files
+
+### Core API Implementation
+- [Ticket Routes](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/routes/ticketRoutes.js) - Ticket management endpoints
+- [User Routes](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/routes/userRoutes.js) - User management endpoints
+- [Analytics Routes](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/routes/analyticsRoutes.js) - Analytics endpoints
+- [Search Routes](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/routes/searchRoutes.js) - Search functionality
+- [Notification Routes](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/routes/notificationRoutes.js) - Notification system
+
+### Controllers
+- [Ticket Controller](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/controllers/ticketController.js) - Ticket business logic
+- [User Controller](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/controllers/userController.js) - User management logic
+- [Analytics Controller](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/controllers/analyticsController.js) - Analytics processing
+- [Search Controller](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/controllers/searchController.js) - Search implementation
+
+### Models
+- [Ticket Model](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/models/Ticket.js) - Ticket data structure
+- [User Model](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/models/User.js) - User data structure
+- [Analytics Model](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/models/Analytics.js) - Analytics data model
+
 ## Base URL
 
 ```

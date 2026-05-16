@@ -6,7 +6,41 @@ A full-featured support ticket management system with MongoDB integration and Gi
 
 NEXUS Support System is an advanced ticket management platform designed for modern support operations. It provides seamless integration with GitHub, comprehensive security features, and a sci-fi themed web interface.
 
-## 📚 Documentation
+## � Project Files
+
+### Main Project Structure
+- [Main Server File](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/server.js) - Core application server
+- [Package Configuration](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/package.json) - Dependencies and scripts
+- [Docker Configuration](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/docker-compose.yml) - Container setup
+- [Environment Setup](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/.env.example) - Environment variables
+
+### Controllers
+- [Ticket Controller](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/controllers/ticketController.js) - Ticket management
+- [User Controller](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/controllers/userController.js) - User management
+- [Analytics Controller](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/controllers/analyticsController.js) - Analytics and reporting
+
+### Models
+- [Ticket Model](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/models/Ticket.js) - Ticket data structure
+- [User Model](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/models/User.js) - User data structure
+- [Analytics Model](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/models/Analytics.js) - Analytics data structure
+
+### Routes
+- [Ticket Routes](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/routes/ticketRoutes.js) - Ticket API endpoints
+- [User Routes](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/routes/userRoutes.js) - User API endpoints
+- [Analytics Routes](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/routes/analyticsRoutes.js) - Analytics API endpoints
+
+### Website
+- [Main Website](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/website/index.html) - Landing page
+- [Features Page](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/website/features.html) - Feature showcase
+- [Documentation Page](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/website/docs.html) - Documentation
+- [Contact Page](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/website/contact.html) - Contact information
+
+### Configuration
+- [Database Config](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/config/database.js) - Database settings
+- [External Services](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/config/external-services.js) - External service configuration
+- [Production Environment](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/config/production.env) - Production settings
+
+## �📚 Documentation
 
 ### Getting Started
 - [Quick Start](QUICKSTART.md) - Get up and running in minutes

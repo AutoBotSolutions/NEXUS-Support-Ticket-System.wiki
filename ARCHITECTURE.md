@@ -2,6 +2,22 @@
 
 This document provides an in-depth overview of NEXUS Support System architecture and design decisions.
 
+## 🔗 Architecture Files
+
+### Core Architecture Components
+- [Main Server](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/server.js) - Application entry point
+- [Database Config](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/config/database.js) - Database configuration
+- [Middleware Directory](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/tree/main/middleware) - All middleware components
+- [Models Directory](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/tree/main/models) - Data models
+- [Controllers Directory](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/tree/main/controllers) - Business logic
+- [Routes Directory](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/tree/main/routes) - API endpoints
+
+### Infrastructure Components
+- [Docker Configuration](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/docker-compose.yml) - Container setup
+- [Nginx Configuration](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/blob/main/nginx/nginx.conf) - Web server config
+- [Monitoring Directory](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/tree/main/monitoring) - Monitoring setup
+- [Logging Directory](https://github.com/AutoBotSolutions/NEXUS-Support-Ticket-System/tree/main/logging) - Logging configuration
+
 ## System Overview
 
 NEXUS is a full-stack web application that provides ticket management capabilities with GitHub integration.
